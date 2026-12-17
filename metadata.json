@@ -1,0 +1,6 @@
+{
+  "name": "HelpMeNow",
+  "description": "Plataforma de consulta rápida de datos clínicos de urgencia mediante brazalete de silicona con código QR permanente.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
